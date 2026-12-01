@@ -121,17 +121,7 @@
 
 
 
- {
-            "name": "華哥-王子短剧",
-            "key": "HHkk",
-            "type": 3,
-"jar": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/21d1fcVH_vip.png;md5;e89ad80c08d44a1533d6e0e7e9842008",
-            "api": "csp_HHkkAmns",
-            "searchable": 0,
-            "quickSearch": 0,
-            "changeable": 1,
-            "genre": "shortdrama"
-        },
+
         {
             "name": "華哥-盒马┃短剧",
             "key": "Hema",
@@ -200,17 +190,7 @@
             "filterable": 0,
             "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
         },
- {
-            "key": "WexAiYueYue",
-            "name": "華哥-闪电",
-            "type": 3,
-"jar": "http://oss4liview.moji.com/thd_file/2026/11/24/0684202079fbec343ec03f772b72e928.jpg;md5;d773eab0709f62b0077f8112765eb6d2",
 
-            "api": "csp_WexAiYueYueGuard",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 0
-        }, 
 
  
         {
