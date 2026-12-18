@@ -748,6 +748,16 @@
   },
     
 
+    {
+      "key": "adramas",
+      "name": "ADramas",
+      "type": 1,
+      "api": "https://adramas.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+  
 
        {
 			"key": "爱瓜TV",
